@@ -1,5 +1,5 @@
 [project]
-name = "gget-mcp"
+name = "iflow-mcp_longevity-genie-gget-mcp"
 version = "0.3.1"
 description = "MCP server for gget bioinformatics library"
 readme = "README.md"
